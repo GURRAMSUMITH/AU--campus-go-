@@ -1,4 +1,5 @@
-# AU CampusGo
+# Zepcart 
+#au campusgo
 
 A full-stack campus ride-sharing and transit coordination platform built with a **Spring Boot (Java 21)** backend and a **MySQL** relational database.
 
