@@ -3,7 +3,7 @@
 
 A full-stack campus ride-sharing and transit coordination platform built with a **Spring Boot (Java 21)** backend and a **MySQL** relational database.
 
-Live : https://aucampusgo.vercel.app/home
+Live Link: https://aucampusgo.vercel.app/home
 
 ---
 
@@ -42,4 +42,4 @@ aucampusgo/
 * **Maven Dependencies (`MySQL` & `JPA`):** `campusgo-backend/pom.xml`
 * **Database Models / Entities:** `campusgo-backend/src/main/java/.../model` (or `entity`)
 * **SQL / JPA Repositories:** `campusgo-backend/src/main/java/.../repository`
-* 
+
